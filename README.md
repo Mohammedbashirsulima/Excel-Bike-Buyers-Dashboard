@@ -1,3 +1,72 @@
-Hello This article discusses a dashboard that you created in Microsoft Excel about bicycle sales to individuals in different regions.
-The project is inspired by Alex Freberg and the dataset can be found here. Let's dive in!
-The first is how the Dashboard(Sales Bikes) dashboard works in Ms. Excel The other is called AdventureWorksDW regarding how to handle SQL Server databases from scratch and also extract them in Power BI via Power query Dataset The dataset originally contained 13 fields consisting of different information such as an individual's salary, marital status, income, and whether or not they bought a bike. Initially, I did some data cleaning and processing to make it more usable and understandable. Some of the operations performed were removing duplicates, replacing values in some fields to improve interpretability and creating Excel functions for the field. First after completing the previous operations I created tables (pivot tables) based on the dataset, with which I was able to create charts in the dashboard described above. The dashboard has 3 basic components listed below: Percentage of bike purchases for the three countries by the value of their sources of income. Percentage of married individuals from social status who bought a bicycle, grouped by their income. The percentage of bicycle purchases made by individuals based on the number of children they have. There are also 2 filters that can be used for all these schemes, marital status and buying roller or not. You can download the Excel File with dashboard from the GitHub repository of this link. Feel free to download the file and switch with the filters as well and see how this is reflected in visualizations. Now, let's look at what we can understand by looking at these perceptions.Insights First, all married people in the three countries have a higher percentage of not buying a bicycle than those who bought a bicycle, a percentage that is concentrated in the North American country of the three countries. Second, we can also see that the percentage of married couples who have not been bought a degree by them is 57% greater than those who have been purchased by the bike by 42%, although in both cases the value of their sources of income is the same. Finally, the percentage of married people who have children, and their percentage is greater if they buy bicycles for their children, and the percentage of their purchases begins to decrease with the increase in the number of children starting from one to 5 children. As for married people without children, their proportions are completely different for people without children, their percentage of buying is greater than not buying them. The end At the beginning of the analysis process I was the opinion and general concept that the process of buying poultry is done by married couples due to the presence of children they have, but after the analysis process the opposite happened unmarried individuals have the ability to buy degrees. This was a fun project that got off to a good start for me in the Data Marketing Analytics field and allowed me to look at bike sales by people in three different regions based on different factors. It also allowed me to use many functions, pivot tables and visualizations to analyze the dataset. Again please browse the dashboard by downloading yourself (above or here). Thank you for taking the time to read this article! Hope you were given a great day!
+# Bike Buyers Dashboard in Excel
+
+An interactive Excel dashboard that shows **which customers buy bikes**, broken down by income, region, marital status and number of children. It is built with data cleaning, pivot tables, charts and slicers.
+
+**Tools:** Microsoft Excel · Pivot Tables · Pivot Charts · Slicers · Data cleaning · Excel formulas
+
+> Project inspired by Alex Freberg (Alex The Analyst).
+
+![Dashboard preview](dashboard.png)
+
+---
+
+## Business Questions
+
+1. How do bike purchases vary by **income level** for married customers?
+2. How do purchases differ across the three **regions** (Europe, North America, Pacific)?
+3. How does the **number of children** affect the likelihood of buying a bike?
+
+## Dataset
+
+| Item | Detail |
+|---|---|
+| Records | 1,000 customers (after removing 26 duplicates from 1,026) |
+| Fields | ID · Marital Status · Gender · Income · Children · Education · Occupation · Home Owner · Cars · Commute Distance · Region · Age · Purchased Bike |
+| Added field | Age bracket (Adolescent, Middle Age, Old), created with an `IF` formula |
+| Regions | North America (508), Europe (300), Pacific (192) |
+| Overall result | 481 of 1,000 customers (48.1%) purchased a bike |
+
+## How I Built It
+
+1. **Kept the original data untouched** on its own sheet (`bike_buyers`) and worked on a copy (`Working Sheet`).
+2. **Removed duplicates**: 26 rows.
+3. **Made values readable**: M/S became Married/Single, M/F became Male/Female, and "10+ Miles" became "More than 10 miles".
+4. **Created an age bracket column** with an `IF` formula.
+5. **Built three pivot tables** and a pivot chart for each.
+6. **Assembled the dashboard** with titles, axis labels and colours.
+7. **Added slicers** for Marital Status, Region, Children and Purchased Bike, connected to the charts so they update together.
+
+## Dashboard
+
+Three charts compare purchasers and non-purchasers by **income**, **region** and **number of children**. The slicers filter all charts at once. Download `Bike_Buyers_Dashboard.xlsx`, open the `Dashboad` sheet and click the slicers to explore.
+
+## Key Findings
+
+- **Singles buy more often than married customers:** 54.1% of single customers bought a bike, against 42.9% of married customers.
+- **Region matters.** Among married customers, **North America** is the weakest market (36.0% bought, 64.0% did not). **Europe** is split evenly (50.0%), and the **Pacific** leans towards buying (53.7%). Across all customers, the Pacific has the highest purchase rate (58.9%).
+- **More children, fewer purchases.** For married customers, the purchase rate is highest at one child (57.5%) and falls to 13.5% at five children. The trend is not perfectly smooth (3 children is higher than 2), but the drop at larger family sizes is clear.
+- **Married customers without children** are close to an even split, with 51.9% buying.
+- **Distance and education also show gaps.** Customers who commute more than 10 miles bought at 29.7%, against 54.6% for those within 1 mile. Customers with partial high school education bought at 26.3%, against 55.2% for those with a bachelor's degree.
+
+**Takeaway:** my initial assumption was that married couples, with children in the household, would be the main bike buyers. The data points the other way: single customers and smaller households buy more often.
+
+## Limitations
+
+These are patterns in a sample of 1,000 customers, not proof of cause and effect. Some groups are small (for example, 52 married customers with five children), so their percentages should be read with care.
+
+## Repository Contents
+
+| File | Description |
+|---|---|
+| `Bike_Buyers_Dashboard.xlsx` | Workbook with the raw data, cleaned data, pivot tables and dashboard |
+| `dashboard.png` | Screenshot of the dashboard |
+| `README.md` | Project overview and findings |
+
+## Skills Demonstrated
+
+Data cleaning · Pivot tables and pivot charts · Slicers and interactive dashboards · `IF` formulas · Data storytelling · Documentation
+
+---
+
+**Author:** Mohamed Bashier · Data Analyst · Power BI (PL-300) · Fabric Analytics Engineer (DP-600)
+[LinkedIn](https://www.linkedin.com/in/mohamedbashirh-dabi)
